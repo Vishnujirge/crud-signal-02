@@ -1,0 +1,19 @@
+<!-- {{ post() }}
+{{ _postService.postSignal() | json }}
+<div style="display: grid; gap: 10px">
+  @for (post of _postService.postSignal(); track post.id) {
+    <mat-card>
+      <h3>{{ post.title }}</h3>
+      <p>{{ post.content }}</p>
+    </mat-card>
+  }
+</div> -->
+
+<div class="row"> 
+    <!-- row is d-flex col-classes are flex-items so you have to wirte that row -->
+  @for (post of _postService.postSignal(); track post.id) {
+    <div class="col-md-4">
+      <app-post-card [postObj]="post"></app-post-card>
+    </div>
+  }
+</div>

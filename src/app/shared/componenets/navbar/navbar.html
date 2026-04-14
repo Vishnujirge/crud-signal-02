@@ -1,0 +1,13 @@
+<!-- <div class="d-flex justify-content-end">
+  <button mat-button (click)="toggleTheme()">Change Theme</button>
+</div> -->
+
+<mat-toolbar>
+  <span>CRUD App</span>
+
+  <span class="spacer"></span>
+  <button mat-button (click)="toggleTheme()">
+    Change Theme {{ isDark ? '☀️ Light' : '🌙 Dark' }}
+  </button>
+  <!-- <button mat-button (click)="toggleTheme()">Theam🌙</button> -->
+</mat-toolbar>
