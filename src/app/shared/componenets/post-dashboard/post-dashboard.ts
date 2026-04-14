@@ -22,8 +22,14 @@ export class PostDashboard implements OnInit {
   }
 
   getData() {
-    this._postService.fetchPosts().subscribe((res) => {
-      console.log(res);
+    this._postService.fetchPosts().subscribe({
+      next: (data) => {
+        console.log(data);
+      },
+      error: (err) => {
+        console.log(err);
+        //snackBar
+      },
     });
   }
 }

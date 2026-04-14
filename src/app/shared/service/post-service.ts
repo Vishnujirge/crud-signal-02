@@ -14,10 +14,10 @@ export class PostService {
   // private readonly BASE_URL: string = 'https://codeblog-database-default-rtdb.firebaseio.com';
   // private readonly POST_API: string = `${this.BASE_URL}/posts.json`;
   private readonly BASE_URL = 'https://codeblog-database-default-rtdb.firebaseio.com';
-  // private readonly POST_API = `${this.BASE_URL}/posts.json`;
-  private readonly POST_API = `  https://crud-b17-js-default-rtdb.firebaseio.com/posts.json
-`;
+  private readonly POST_API = `${this.BASE_URL}/posts.json`;
+  // private readonly POST_API = `  https://crud-b17-js-default-rtdb.firebaseio.com/posts.json`;
   postSignal = signal<Ipost[]>([]);
+  selectedPost = signal<Ipost[]>([])
 
   fetchPosts(): Observable<Ipost[]> {
     return this._http.get(this.POST_API).pipe(

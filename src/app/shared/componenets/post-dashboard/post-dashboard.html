@@ -9,10 +9,10 @@
   }
 </div> -->
 
-<div class="row"> 
-    <!-- row is d-flex col-classes are flex-items so you have to wirte that row -->
+<div class="row">
+  <!-- row is d-flex col-classes are flex-items so you have to wirte that row -->
   @for (post of _postService.postSignal(); track post.id) {
-    <div class="col-md-4">
+    <div class="col-md-4 mt-4">
       <app-post-card [postObj]="post"></app-post-card>
     </div>
   }
