@@ -16,15 +16,15 @@
 <!-- </mat-toolbar> -->
 
 <!-- ==============2nd ui========= -->
-<mat-toolbar color="primary" class="navbar">
-  <!-- Left: Title -->
-  <span class="title">CRUD App</span>
+<!-- <mat-toolbar color="primary" class="navbar"> -->
+<!-- Left: Title -->
+<!-- <span class="title">CRUD App</span> -->
 
-  <!-- Spacer -->
-  <span class="spacer"></span>
+<!-- Spacer -->
+<!-- <span class="spacer"></span> -->
 
-  <!-- Right: Theme Toggle -->
-  <!-- <div class="theme-box">
+<!-- Right: Theme Toggle -->
+<!-- <div class="theme-box">
     <mat-icon>
       {{ isDark ? 'dark_mode' : 'light_mode' }}
     </mat-icon>
@@ -32,9 +32,26 @@
     <mat-slide-toggle class="theme-toggle" (change)="toggleTheme()" [checked]="isDark">
     </mat-slide-toggle>
   </div> -->
-  <div class="theme-box">
+<!-- <div class="theme-box">
     <mat-icon>{{ isDark ? 'dark_mode' : 'light_mode' }}</mat-icon>
     <span>{{ isDark ? 'Dark' : 'Light' }}</span>
     <mat-slide-toggle (change)="toggleTheme()" [checked]="isDark"></mat-slide-toggle>
   </div>
+</mat-toolbar> -->
+
+<mat-toolbar color="primary" class="navbar">
+  <!-- ✅ Menu Button (IMPORTANT) -->
+  <button mat-icon-button (click)="sidenav.toggle()">
+    <mat-icon>menu</mat-icon>
+  </button>
+
+  <!-- Title -->
+  <span class="title">CRUD App</span>
+
+  <span class="spacer"></span>
+
+  <!-- Theme Toggle -->
+  <mat-slide-toggle (change)="toggleTheme()" [checked]="isDark">
+    {{ isDark ? '🌙 Dark' : '☀️ Light' }}
+  </mat-slide-toggle>
 </mat-toolbar>

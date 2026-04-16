@@ -1,4 +1,4 @@
-import { Component, OnInit } from '@angular/core';
+import { Component, Input, OnInit } from '@angular/core';
 import { MATERIAL_IMPORTS } from '../../const/material';
 
 @Component({
@@ -10,7 +10,7 @@ import { MATERIAL_IMPORTS } from '../../const/material';
 export class Navbar implements OnInit {
   // ✅ default dark
   isDark = true;
-
+@Input() sidenav: any;
   ngOnInit() {
     document.body.classList.add('dark'); // 🌙 default theme
   }
