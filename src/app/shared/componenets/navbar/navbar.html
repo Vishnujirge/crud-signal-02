@@ -24,12 +24,17 @@
   <span class="spacer"></span>
 
   <!-- Right: Theme Toggle -->
-  <div class="theme-box">
+  <!-- <div class="theme-box">
     <mat-icon>
       {{ isDark ? 'dark_mode' : 'light_mode' }}
     </mat-icon>
 
     <mat-slide-toggle class="theme-toggle" (change)="toggleTheme()" [checked]="isDark">
     </mat-slide-toggle>
+  </div> -->
+  <div class="theme-box">
+    <mat-icon>{{ isDark ? 'dark_mode' : 'light_mode' }}</mat-icon>
+    <span>{{ isDark ? 'Dark' : 'Light' }}</span>
+    <mat-slide-toggle (change)="toggleTheme()" [checked]="isDark"></mat-slide-toggle>
   </div>
 </mat-toolbar>
