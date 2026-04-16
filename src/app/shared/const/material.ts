@@ -3,6 +3,7 @@ import { MatCardModule } from '@angular/material/card';
 import { MatIconModule } from '@angular/material/icon';
 import { MatListModule } from '@angular/material/list';
 import { MatSidenavModule } from '@angular/material/sidenav';
+import { MatSlideToggle } from '@angular/material/slide-toggle';
 import { MatSnackBarModule } from '@angular/material/snack-bar';
 import { MatToolbarModule } from '@angular/material/toolbar';
 
@@ -13,5 +14,6 @@ export const MATERIAL_IMPORTS = [
   MatToolbarModule,
   MatSidenavModule,
   MatSnackBarModule,
-  MatListModule
+  MatListModule,
+  MatSlideToggle
 ];

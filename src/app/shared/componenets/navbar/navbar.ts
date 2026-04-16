@@ -19,4 +19,8 @@ export class Navbar implements OnInit {
     this.isDark = !this.isDark;
     document.body.classList.toggle('dark', this.isDark);
   }
+  //   toggleTheme() {
+  //     this.isDark = !this.isDark;
+  //     document.body.classList.toggle('dark-theme');
+  //   }
 }

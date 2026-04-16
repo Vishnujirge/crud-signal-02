@@ -1,13 +1,35 @@
 <!-- <div class="d-flex justify-content-end">
   <button mat-button (click)="toggleTheme()">Change Theme</button>
 </div> -->
-
+<!-- 
 <mat-toolbar>
   <span>CRUD App</span>
 
-  <span class="spacer"></span>
-  <button mat-button (click)="toggleTheme()">
+  <span class="spacer"></span> -->
+<!-- <button mat-button (click)="toggleTheme()">
     Change Theme {{ isDark ? '☀️ Light' : '🌙 Dark' }}
-  </button>
-  <!-- <button mat-button (click)="toggleTheme()">Theam🌙</button> -->
+  </button> -->
+<!-- <mat-slide-toggle  (change)="toggleTheme()">
+  {{ isDark ? 'Dark 🌙' : 'Light ☀️' }}
+</mat-slide-toggle> -->
+<!-- <button mat-button (click)="toggleTheme()">Theam🌙</button> -->
+<!-- </mat-toolbar> -->
+
+<!-- ==============2nd ui========= -->
+<mat-toolbar color="primary" class="navbar">
+  <!-- Left: Title -->
+  <span class="title">CRUD App</span>
+
+  <!-- Spacer -->
+  <span class="spacer"></span>
+
+  <!-- Right: Theme Toggle -->
+  <div class="theme-box">
+    <mat-icon>
+      {{ isDark ? 'dark_mode' : 'light_mode' }}
+    </mat-icon>
+
+    <mat-slide-toggle class="theme-toggle" (change)="toggleTheme()" [checked]="isDark">
+    </mat-slide-toggle>
+  </div>
 </mat-toolbar>
